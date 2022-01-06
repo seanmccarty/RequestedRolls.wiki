@@ -6,7 +6,7 @@ To send a roll.
 2. Select the appropriate option from a combo box
 3. Set the DC as appropriate
 4. Click the die button to Request the Roll
-# Main Page
+# Main Console
 ### Rolls (1)
 Click this button to show rolls that are currently available for the GM if you closed the window.
 ### Selector Windows (2)
