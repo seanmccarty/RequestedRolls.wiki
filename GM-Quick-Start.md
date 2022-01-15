@@ -7,6 +7,7 @@ To send a roll.
 3. Set the DC as appropriate
 4. Click the die button to Request the Roll
 # Main Console
+![Console Showing Callouts for Various Features](images/ConsoleMarked.jpg)
 ## My Pending Rolls (1)
 Click this button to show rolls that are currently available for the GM if you closed the window.
 ## Selector Windows (2)
@@ -14,20 +15,18 @@ You can select each character currently available in the Combat Tracker. You can
 A green frame indicates a character is selected. The dragon PC and skeleton NPC are currently selected.  
 A red dot indicates that character has rolls to make. The dragon PC has rolls to make.
 
-You can use the buttons next to the name to, from left to right, to select all characters, select a random character, or deselect all characters.
+You can use the buttons next to the PCs and NPCs label to, from left to right, select all characters, select a random character, or deselect all characters.
 ## Expander Trays (3)
 **Tip** Editing a DC is the same as editing at the bottom.
 * The Check tray is open, but nothing has been selected to be shown.
 * The Save tray is currently collapsed.
 * The Skill tray is open and you can click the roll you want.
 ## Settings (4)
-**Tower Roll Selector** When the eye is selected, all players see the roll results. If it is set to hidden, when the player makes a roll, it will go through the tower so that only the GM sees the results.  
+**Hidden Rolls** When the eye is selected, all players see the roll results. If it is set to hidden, when the player makes a roll, it will go through the tower so that only the GM sees the results.  
 **Click Expander Tray to Roll** When selected, clicking on a button in the expander tray sends that roll immediately. Normally, they only select the roll.  
 **Link DC Fields** When selected, editing any DC field automatically edits them all. Normally, they are set on a per roll basis.
 ## Roll Combo Boxes (5)
 These boxes are largely self explanatory. Click the button with a die on it, to send the roll of the selected type.
-
-![Console Showing Callouts for Various Features](images/ConsoleMarked.jpg)
 
 ***
 
