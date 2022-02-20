@@ -1,5 +1,10 @@
 This addresses the primary options set via Fantasy Grounds options menu. (The little gear button). Occasionally, experimental settings may be available.
 
+### Experimental: Use JSON to send rolls  
+*GM Only Option*  
+Default: On  
+Sends rolls using JSON instead of custom OOB message. Turn off if you have issues.
+
 ### NPC: Prompt owner to roll saves
 *GM Only Option*  
 Default: Off  
@@ -13,7 +18,7 @@ Each player sets this setting for themselves. When set to to On, this will cause
 * The character makes automatic death saving throws
 
 ### Use desktop modifiers after popup
-Default: On
+Default: On  
 Each player sets this setting for themselves.  
 When set to On, this allows the player or GM to use the desktop Modifier widget (at the bottom left of the desktop) to apply plus or minus to the rolls after displayed.  
 **Only 5E** supports the adv/dis modifiers. This applies rules as written logic to having (dis)advantage on a roll.
