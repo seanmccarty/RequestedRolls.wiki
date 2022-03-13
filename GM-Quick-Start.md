@@ -24,7 +24,11 @@ You can use the buttons next to the PCs and NPCs label to, from left to right, s
 ## Settings (4)
 **Hidden Rolls** When the eye is selected, all players see the roll results. If it is set to hidden, when the player makes a roll, it will go through the tower so that only the GM sees the results.  
 **Click Expander Tray to Roll** When selected, clicking on a button in the expander tray sends that roll immediately. Normally, they only select the roll.  
-**Link DC Fields** When selected, editing any DC field automatically edits them all. Normally, they are set on a per roll basis.
+**Link DC Fields** When selected, editing any DC field automatically edits them all. Normally, they are set on a per roll basis.  
+[NOT SHOWN IN PICTURE]  
+**Auto Roll for GM** When selected, automatically rolls for all rolls sent to a GM controlled character and no popup is shown.  
+**Clear Targets When Rolls Are Sent** When selected, clears selected characters after every roll.  
+**Copy Active Targets from CT** Clears the selection and then selects the same targets as the currently active character in the CT.  
 ## Roll Combo Boxes (5)
 These boxes are largely self explanatory. Click the button with a die on it, to send the roll of the selected type.
 
