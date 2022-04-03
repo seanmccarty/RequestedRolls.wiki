@@ -12,7 +12,7 @@ Each player sets this setting for themselves. When set to to On, this will cause
 Default: Off  
 When set to off, automatically hides the fields for manual dice and relevant buttons on the popup window.
 
-### Use desktop modifiers after popup
+### RR: Use desktop modifiers after popup
 Default: On  
 Each player sets this setting for themselves.  
 When set to On, this allows the player or GM to use the desktop Modifier widget (at the bottom left of the desktop) to apply plus or minus to the rolls after displayed.  
