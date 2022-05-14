@@ -3,7 +3,7 @@ This addresses the primary options set via Fantasy Grounds options menu. (The li
 ## Per User Settings
 ### PC: Prompt owner to roll saves
 Default: Off  
-Each player sets this setting for themselves. When set to to On, this will cause a popup with the roll whenever. This looks very similar to when a GM sends roll requests.
+Each player sets this setting for themselves. When set to to On, this will cause a popup with the roll whenever. This looks very similar to when a GM sends roll requests. If using the _FriendZone_ or _Cohorts and Companions_ extension, this will also popup the saves for client-owned NPCs.
 * Another character forces the player to make a save e.g. Fireball
 * Concentration is rolled
 * The character makes automatic death saving throws
@@ -23,11 +23,6 @@ When set to On, this allows the player or GM to use the desktop Modifier widget 
 *GM Only Option*  
 Default: Off  
 Pushes details of cancelled roll to GM and displays a basic summary for the user. Only pushes messages when a client cancels a roll. (No message when GM cancels.)
-
-### Experimental: Use JSON to send rolls  
-*GM Only Option*  
-Default: On  
-Sends rolls using JSON instead of custom OOB message. Turn off if you have issues.
 
 ### NPC: Prompt owner to roll saves
 *GM Only Option*  
