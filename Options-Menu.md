@@ -12,12 +12,6 @@ Each player sets this setting for themselves. When set to to On, this will cause
 Default: Off  
 When set to off, automatically hides the fields for manual dice and relevant buttons on the popup window.
 
-### RR: Use desktop modifiers after popup
-Default: On  
-Each player sets this setting for themselves.  
-When set to On, this allows the player or GM to use the desktop Modifier widget (at the bottom left of the desktop) to apply plus or minus to the rolls after displayed.  
-**Only 5E** supports the adv/dis modifiers. This applies rules as written logic to having (dis)advantage on a roll.
-
 ## GM Only Settings
 ### Broadcast message when user cancels a roll
 *GM Only Option*  
