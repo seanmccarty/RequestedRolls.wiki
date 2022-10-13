@@ -6,6 +6,8 @@ Once the roll is shown to you, you can still apply modifiers using the modifiers
 
 If you don't want to see the manual roll fields, see the [Options Menu](Options-Menu) for how to change this.  
 
+You can also drag the die button to the chat or the tower if you prefer. Dragging a secret roll to the chat does not make it visible for players.  
+
 **Figure: User View Example**
 
 ![User View Example](images/userView.png)
