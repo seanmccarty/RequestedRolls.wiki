@@ -18,6 +18,11 @@ When set to off, automatically hides the fields for manual dice and relevant but
 Default: Off  
 Pushes details of cancelled roll to GM and displays a basic summary for the user. Only pushes messages when a client cancels a roll. (No message when GM cancels.)
 
+### Experimental: Allow rolls to be staged
+*GM Only Option*  
+Default: On  
+Overrides the default roll resolution process to allow players and GM to see the totals for rolls before they resolve. The roll continues with the click of a button.
+
 ### NPC: Prompt owner to roll saves
 *GM Only Option*  
 Default: Off  
