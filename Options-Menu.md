@@ -12,6 +12,11 @@ Each player sets this setting for themselves. When set to to On, this will cause
 Default: Off  
 When set to off, automatically hides the fields for manual dice and relevant buttons on the popup window.
 
+### Experimental: Suppress Dice Animations
+*This is in the RR section of the menu for now*  
+Default: Off  
+Stops the dice from being physically rolled and use a random number to resolve it. This does not work on dice math expressions such as 4d6d1.
+
 ## GM Only Settings
 ### Broadcast message when user cancels a roll
 *GM Only Option*  
