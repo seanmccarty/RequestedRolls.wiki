@@ -8,11 +8,11 @@ Each player sets this setting for themselves. When set to to On, this will cause
 * Concentration is rolled
 * The character makes automatic death saving throws
 
-### RR: Always show manual dice entry fields
+### View: Always show manual dice entry fields
 Default: Off  
 When set to off, automatically hides the fields for manual dice and relevant buttons on the popup window.
 
-### Experimental: Suppress Dice Animations
+### View: Suppress Dice Animations
 *This is in the RR section of the menu for now*  
 Default: Off  
 Stops the dice from being physically rolled and use a random number to resolve it. This does not work on dice math expressions such as 4d6d1.
@@ -23,7 +23,7 @@ Stops the dice from being physically rolled and use a random number to resolve i
 Default: Off  
 Pushes details of cancelled roll to GM and displays a basic summary for the user. Only pushes messages when a client cancels a roll. (No message when GM cancels.)
 
-### Experimental: Allow rolls to be staged
+### Allow rolls to be staged
 *GM Only Option*  
 Default: On  
 Overrides the default roll resolution process to allow players and GM to see the totals for rolls before they resolve. The roll continues with the click of a button.
