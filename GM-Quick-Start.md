@@ -65,13 +65,12 @@ For each entry, there are three pieces of information.
 
 ![Console Showing the Other Menu](images/OtherUnmarked.jpg)
 
-# Staged Rolls (Experimental)
-This feature is currently in active development, so you may see some hiccups and the process may change over time.  
+# Staged Rolls
 I will use Bardic Inspiration as an example. Follow along in the picture.
 1. Click on the green plus to add a new roll.
 2. Click on the magnifying glass to open the details.
 3. Enter the name of the identifier and its type. In this case, BardicInspiration and Effect. This means that when a character has the effect "BardicInspiration" they will get the popup. If there are no spaces in the identifier, players can put a colon and then a dice string such as "BardicInspiration:1d6". If you would like spaces in your identifier, it will look for exact matches only.
 4. Place a checkmark by the rolls types you would like the popup to show for. You can add additional roll types by manually typing them in - must match the case insensitive internal ruleset name - or drag a roll onto the sheet of the type that you would like to add. e.g. drag a skill roll onto the window instead of the chat.  
 
-Now if the character has the correct identifier and their character makes one of the prescribed rolls, they will get popup like shown in the right of the below photo.
+Now if the character has the correct identifier and their character makes one of the prescribed rolls, they will get a green popup in the manual rolls window.
 ![Explanation of Setting Up Staged Rolls](images/StageRollGMGuide.jpg)
