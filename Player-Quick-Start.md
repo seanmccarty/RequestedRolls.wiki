@@ -16,11 +16,12 @@ You can also drag the die button to the chat or the tower if you prefer. Draggin
 
 ![User View Example](images/userView.png)
 
-# Staged Rolls (Experimental)  
+# Staged Rolls
 When you see the staged rolls window, you can edit the roll before knowing the results.  
 You can ask the GM to configure certain rolls to stage for you. These can be stored as feats, features, traits, or effects. (Your ruleset may vary.) For example, you could ask for saving throws to show when you have the effect "Bardic Inspiration" or for attack rolls when you have the feature "Lucky".   
-* You can click on a die button below an entry to reroll that entry. You can then choose to enter that value into the field. This does not happen automatically.  
+* You can click on a die button below an entry to reroll that entry. You can then choose to enter that value into the field. This does not happen automatically by default, but you can press and hold the "Control" key while rolling for this to happen.
 * You can enter a number of your choice into the roll.
 * You can drag a die from the dice tray onto the entry, and it will automatically roll the die and add it to the page.  
+* Clicking a reason with a dice expression (e.g. 1d12) will expire the effect and roll the dice.  
 
 Click the check mark when you are ready for the roll to complete.
