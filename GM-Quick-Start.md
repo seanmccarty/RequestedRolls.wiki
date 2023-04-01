@@ -73,4 +73,6 @@ I will use Bardic Inspiration as an example. Follow along in the picture.
 4. Place a checkmark by the rolls types you would like the popup to show for. You can add additional roll types by manually typing them in - must match the case insensitive internal ruleset name - or drag a roll onto the sheet of the type that you would like to add. e.g. drag a skill roll onto the window instead of the chat.  
 
 Now if the character has the correct identifier and their character makes one of the prescribed rolls, they will get a green popup in the manual rolls window.
+
+See [Player Quick Start](Player-Quick-Start) for how to use this feature for your own characters.  
 ![Explanation of Setting Up Staged Rolls](images/StageRollGMGuide.jpg)
