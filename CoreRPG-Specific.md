@@ -3,5 +3,5 @@ The skill roll entries are composed of 2 to 3 entries separated by `~`. These ca
 This lookup only works on PCs (not NPCs). If the requested skill is not available on the specific character, it will roll the default dice roll entered if present. Otherwise, it will present a message that the roll is not defined for the given character.
 Other example rolls   
 `Stats~Strength`  
-`Weapon~Crossbow~d12+1`
+`Weapon~Crossbow~d12+1`  
 `Strength~Strength`
