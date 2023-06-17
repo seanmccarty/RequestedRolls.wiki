@@ -1,6 +1,6 @@
 Check out the [Issue Tracker](https://github.com/seanmccarty/RequestedRolls/issues) for current ideas and issues.
 
-## For developers
+## Popup saving throws   
 ### You can register your roll types to show as popups by default. If 
 1. Processing happens on host side
 2. and it needs to be sent to the client for display
@@ -9,7 +9,7 @@ Check out the [Issue Tracker](https://github.com/seanmccarty/RequestedRolls/issu
 Then you should use `RRActionManager.registerRollType(sNewRollType)`.  
 The equivalent function to remove the roll type is `unregisterRollType(sType)`.  
 
-### You can also register the starting string of a save description. If
+###  You can also register the starting string of a save description. If
 1. It is a saving throw that defines `rRoll.sSaveDesc`
 2. and your `sSaveDesc` always starts with the same string  
 
