@@ -76,3 +76,16 @@ Now if the character has the correct identifier and their character makes one of
 
 See [Player Quick Start](Player-Quick-Start) for how to use this feature for your own characters.  
 ![Explanation of Setting Up Staged Rolls](images/StageRollGMGuide.jpg)
+
+# Chat command for rolls
+The command can be typed and then dragged to the hotkey bar for easy access
+The command will look something like this   
+/RRcmd type:check|subType:charisma|DC:10|secret:true|target:Bing|target:Bong
+
+Each argument is separated by a |. Each argument consists of a key value pair separated by a colon. The target parameter may be repeated.
+Possible keys are as follows.
+* **sType**: the general category of the roll, e.g. save, check, skill, dice, init are typically available
+* **subType** (optional): additional info needed for the roll, e.g. charisma, wisdom, 3d6.
+* **secret** (optional, default=false): the word true or false. If true the roll will happen in the dice tower.
+* **DC** (optional): for rulesets where the GM sets the DC, they may specify the target here
+* **target** (optional, repeatable, default uses the RR console selection): the value for this is the display name of the character desired. If the name is not unique, it will make all of the characters with that name roll. If the target value is not passed, the roll will be sent to whoever is selected on the console.
