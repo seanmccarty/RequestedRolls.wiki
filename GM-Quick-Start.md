@@ -84,7 +84,7 @@ The command will look something like this
 
 Each argument is separated by a |. Each argument consists of a key value pair separated by a colon. The target parameter may be repeated.
 Possible keys are as follows.
-* **sType**: the general category of the roll, e.g. save, check, skill, dice, init are typically available
+* **type**: the general category of the roll, e.g. save, check, skill, dice, init are typically available
 * **subType** (optional): additional info needed for the roll, e.g. charisma, wisdom, 3d6.
 * **secret** (optional, default=false): the word true or false. If true the roll will happen in the dice tower.
 * **DC** (optional): for rulesets where the GM sets the DC, they may specify the target here
