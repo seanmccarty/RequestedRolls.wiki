@@ -88,4 +88,5 @@ Possible keys are as follows.
 * **subType** (optional): additional info needed for the roll, e.g. charisma, wisdom, 3d6.
 * **secret** (optional, default=false): the word true or false. If true the roll will happen in the dice tower.
 * **DC** (optional): for rulesets where the GM sets the DC, they may specify the target here
+* **targetType** (optional): must be all, PC, or NPC to select all characters of that type
 * **target** (optional, repeatable, default uses the RR console selection): the value for this is the display name of the character desired. If the name is not unique, it will make all of the characters with that name roll. If the target value is not passed, the roll will be sent to whoever is selected on the console.
