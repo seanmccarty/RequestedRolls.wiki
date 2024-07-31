@@ -90,3 +90,8 @@ Possible keys are as follows.
 * **DC** (optional): for rulesets where the GM sets the DC, they may specify the target here
 * **targetType** (optional): must be all, PC, or NPC to select all characters of that type
 * **target** (optional, repeatable, default uses the RR console selection): the value for this is the display name of the character desired. If the name is not unique, it will make all of the characters with that name roll. If the target value is not passed, the roll will be sent to whoever is selected on the console.
+
+# Ruleset specific /RRcmd types
+5E: /RRcmd type:concentration ...
+
+SFRPG: /RRcmd type:init|subType:skill ... where "skill" is the name of the skill you would like it to use, e.g., Stealth
