@@ -25,3 +25,6 @@ You can ask the GM to configure certain rolls to stage for you. These can be sto
 * Clicking a reason with a dice expression (e.g. 1d12) will expire the effect and roll the dice.  
 
 Click the check mark when you are ready for the roll to complete.
+
+# Contest Rolls - 5E only
+Contest rolls allows you to trigger opposed rolls, e.g., grappling or trying to keep a door shut. If the GM has set these up, you will have a section called "Requested Rolls Contest" in the Actions tab of your character sheet. You can drag-and-drop or click to roll like most actions on the character sheet.
