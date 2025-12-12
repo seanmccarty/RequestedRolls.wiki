@@ -77,6 +77,15 @@ Now if the character has the correct identifier and their character makes one of
 See [Player Quick Start](Player-Quick-Start) for how to use this feature for your own characters.  
 ![Explanation of Setting Up Staged Rolls](images/StageRollGMGuide.jpg)
 
+# Contest Rolls - 5E only
+After you add a contest roll, it will show up on player and NPC character sheets automatically. After adding an entry, click on the gear to configure it.
+1. Identifier - give it a name, e.g., grapple
+2. Select which type of roll it is, e.g., check, save, skill
+3. Add roll sub types as applicable, some roll types do not have sub types.
+4. For each sub type, you will enter whether the originator or the target can roll that specific sub type. See below for how you could set up grappling for DnD 5E 2014.
+
+IMAGE HERE
+
 # Chat command for rolls
 The command can be typed and then dragged to the hotkey bar for easy access
 The command will look something like this   
