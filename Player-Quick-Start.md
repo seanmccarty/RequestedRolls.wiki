@@ -13,7 +13,7 @@ You can also drag the die button to the chat or the tower if you prefer. Draggin
 # Chat commands: type /RR in the chat box to see your available chat commands
 
 **Figure: User View Example**
-
+You will not see the individual dice fields and the check box if you hav eturned off always show manual dice entry fields.
 ![User View Example](images/userView.png)
 
 # Staged Rolls

@@ -15,7 +15,7 @@ Or :
 3. Drag the die button onto the target of choice to Request the Roll. These can also be dragged directly to the combat tracker.  
 
 # Main Console
-![Console Showing Callouts for Various Features](images/ConsoleMarked.jpg)
+![Console Showing Callouts for Various Features](images/MainTab.png)
 ## My Pending Rolls (1)
 Click this button to show rolls that are currently available for the GM if you closed the window.
 ## Selector Windows (2)
@@ -54,28 +54,31 @@ These boxes are largely self explanatory. Click the button with a die on it, to 
 # Options Page
 
 For the four main roll types, you can add custom named rolls.
-For each entry, there are three pieces of information.
-* Show?: One gold star = shown in the combo box; two gold stars = show in the combo box and the expander tray
-* Name: The exact name of the roll to be done
+For each roll type, you can set the width of the boxes you want for the large buttons.
+If you set the button to Hidden on Console, it will hide the expander tray of large buttons for that type.
+For each entry, there are four pieces of information.
+* Show in Combobox: If selected, you can pick it in the main comboboxes.
+* Show in Big Buttons: If selected, it will show up as one of the large buttons.
+* Name: The exact name of the roll to be done.
 * Short Name: (optional) If present, this will be displayed in the expander trays instead of the full name.
 
 **Tip** Enter subskills with the pattern "Skill (Subskill)" i.e. Knowledge (Squiggle). Do not use parentheses unless you are indicating a subskill. The skill still needs to be entered on each PC character sheet or a generic roll will be done.  
 **Tip** Most dice expressions are supported. For example, (3d4+2d6)kl2, 1d6+3, 2d6d1, d4+d20 all work, but (3*2)d6 does not.
 
 
-![Console Showing the Other Menu](images/OtherUnmarked.jpg)
+![Console Showing the Options Menu](images/OptionsTab.png)
 
 # Staged Rolls
 I will use Bardic Inspiration as an example. Follow along in the picture.
 1. Click on the green plus to add a new roll.
-2. Click on the magnifying glass to open the details.
+2. Click to to open the details.
 3. Enter the name of the identifier and its type. In this case, BardicInspiration and Effect. This means that when a character has the effect "BardicInspiration" they will get the popup. If there are no spaces in the identifier, players can put a colon and then a dice string such as "BardicInspiration:1d6". If you would like spaces in your identifier, it will look for exact matches only.
 4. Place a checkmark by the rolls types you would like the popup to show for. You can add additional roll types by manually typing them in - must match the case insensitive internal ruleset name - or drag a roll onto the sheet of the type that you would like to add. e.g. drag a skill roll onto the window instead of the chat.  
 
 Now if the character has the correct identifier and their character makes one of the prescribed rolls, they will get a green popup in the manual rolls window.
 
 See [Player Quick Start](Player-Quick-Start) for how to use this feature for your own characters.  
-![Explanation of Setting Up Staged Rolls](images/StageRollGMGuide.jpg)
+![Explanation of Setting Up Staged Rolls](images/StageRollGMGuide.png)
 
 # Contest Rolls - 5E only
 After you add a contest roll, it will show up on player and NPC character sheets automatically. After adding an entry, click on the gear to configure it.
