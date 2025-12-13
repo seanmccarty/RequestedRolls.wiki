@@ -84,7 +84,7 @@ After you add a contest roll, it will show up on player and NPC character sheets
 3. Add roll sub types as applicable, some roll types do not have sub types.
 4. For each sub type, you will enter whether the originator or the target can roll that specific sub type. See below for how you could set up grappling for DnD 5E 2014.
 
-IMAGE HERE
+![Contest Roll Grapple Example](images/contestRollExample.png)
 
 # Chat command for rolls
 The command can be typed and then dragged to the hotkey bar for easy access
